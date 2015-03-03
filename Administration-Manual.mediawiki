@@ -12,60 +12,87 @@ After the installation you have a new menu entry in your backend: Component > Cl
 
 === Configuration ===
 {|
+! Section
 ! Label
 ! Description
 |-
-|Custom 1-5
-|Set the labels of the 5 custom fields.
-|-
+|Common
 |Image directiory
 |Set the directory where you store the images of your members.
 |-
+|Common
 |Membership type
 |Different types of membership. Use the following format: VALUE1=Display1;VALUE2=Display2...
 |-
+|Common
 |Board jobs
 |Possible jobs in the board. Use the following format: VALUE1=Display1;VALUE2=Display2...
 |-
+|Custom fields
+|Label custom field 1-5
+|Set the labels of the 5 custom fields.
+|-
+|Detail view
 |Detail image column
 |
 |-
+|Detail view
 |Detail height
 |
 |-
+|Detail view
 |Detail width
 |
 |-
-|Show detail label
+|Detail view
+|Detail show label
 |
 |-
+|Detail view
+|Color
+|
+|-
+|Detail view
+|Background color
+|
+|-
+|Detail view
 |Detail CSS
 |
 |-
-|Detail Column 1-10
+|Detail view
+|Detail person field 1-10
 |
 |-
+|Detail view
 |Detail membership title
 |
 |-
+|Detail view
 |Detail membership column 1-5
 |
 |-
+|Detail view
 |Detail membership sort column 1-2
 |
 |-
+|Detail view
 |Detail membership sort direction 1-2
 |
 |-
+|Detail view
 |Detail board title
 |
 |-
+|Detail view
 |Detail board column 1-5
 |
 |-
+|Detail view
 |Detail board sort column 1-2
 |
 |-
+|Detail view
 |Detail board sort direction 1-2
 |
 |}
