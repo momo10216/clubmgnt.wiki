@@ -1,0 +1,48 @@
+== Installation ==
+=== com_clubmanagement ===
+The component com_clubmanagement is the main part of ClubManagement?. Get the newest version from here.
+
+=== mod_cm_birthday ===
+Module to announce upcoming birthdays of club members. Get the newest version from here.
+
+== Backend ==
+=== Menu ===
+
+After the installation you have a new menu entry in your backend: Component > Club Management.
+
+=== Configuration ===
+{|
+!Label
+!Description
+Custom 1-5 	Set the labels of the 5 custom fields.
+Image directiory 	Set the directory where you store the images of your members.
+Membership type 	Different types of membership. Use the following format: VALUE1=Display1;VALUE2=Display2...
+Board jobs 	Possible jobs in the board. Use the following format: VALUE1=Display1;VALUE2=Display2...
+Detail image column 	 
+Detail height 	 
+Detail width 	 
+Show detail label 	 
+Detail CSS 	 
+Detail Column 1-10 	 
+Detail membership title 	 
+Detail membership column 1-5 	 
+Detail membership sort column 1-2 	 
+Detail membership sort direction 1-2 	 
+Detail board title 	 
+Detail board column 1-5 	 
+Detail board sort column 1-2 	 
+Detail board sort direction 1-2 	 
+|}
+
+== Frontend ==
+=== Person ===
+==== Detail ====
+==== Form ====
+=== Membership ===
+==== Addresslist ====
+==== Businesscard ====
+==== Standard list ====
+=== Board ===
+==== Addresslist ====
+==== Businesscard ====
+==== Standard list ====
