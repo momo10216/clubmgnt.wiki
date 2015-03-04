@@ -152,7 +152,7 @@ Container of all membership datas including most fields of the related person ob
 |-
 | modifieddate
 | Modify date/time
-|- style="font-style: italic; color: green;"
+|- 
 | salutation
 | See object "person".
 |-
@@ -238,45 +238,130 @@ Container of all membership datas including most fields of the related person ob
 == Board ==
 
 Container of all board datas including most fields of the related person object.
-List of fields Column 	Description
-id 	Primary key
-published 	Publish the data to the public.
-person_id 	related person (Foreign key to person).
-job 	Membership type. Customizable see preferences.
-sortorder 	 
-begin 	Begin date of this membership.
-end 	End date of this membership.
-beginyear 	Calculated field. Year of begin.
-endyear 	Calculated field. Year of end
-beginendyear 	Calculated field. beginyear - endyear
-createdby 	Create user name
-createddate 	Create date/time
-modifiedby 	Modify user name
-modifieddate 	Modify date/time
-salutation 	See object "person".
-name 	See object "person".
-birthname 	See object "person".
-firstname 	See object "person".
-middlename 	See object "person".
-nickname 	See object "person".
-nickfirstname 	See object "person".
-address 	See object "person".
-city 	See object "person".
-zip 	See object "person".
-country 	See object "person".
-state 	See object "person".
-hh_person_id 	See object "person".
-hh_salutation_override 	See object "person".
-hh_name_override 	See object "person".
-birthday 	See object "person".
-deceased 	See object "person".
-telephone 	See object "person".
-mobile 	See object "person".
-url 	See object "person".
-email 	See object "person".
-image 	See object "person".
-custom1 	See object "person".
-custom2 	See object "person".
-custom3 	See object "person".
-custom4 	See object "person".
-custom5 	See object "person".
+{|
+!Column
+!Description
+|-
+| id
+| Primary key
+|-
+| published
+| Publish the data to the public.
+|-
+| person_id
+| related person (Foreign key to person).
+|-
+| job
+| Membership type. Customizable see preferences.
+|-
+| sortorder
+|  
+|-
+| begin
+| Begin date of this membership.
+|-
+| end
+| End date of this membership.
+|-
+| beginyear
+| Calculated field. Year of begin.
+|-
+| endyear
+| Calculated field. Year of end
+|-
+| beginendyear
+| Calculated field. beginyear - endyear
+|-
+| createdby
+| Create user name
+|-
+| createddate
+| Create date/time
+|-
+| modifiedby
+| Modify user name
+|-
+| modifieddate
+| Modify date/time
+|-
+| salutation
+| See object "person".
+|-
+| name
+| See object "person".
+|-
+| birthname
+| See object "person".
+|-
+| firstname
+| See object "person".
+|-
+| middlename
+| See object "person".
+|-
+| nickname
+| See object "person".
+|-
+| nickfirstname
+| See object "person".
+|-
+| address
+| See object "person".
+|-
+| city
+| See object "person".
+|-
+| zip
+| See object "person".
+|-
+| country
+| See object "person".
+|-
+| state
+| See object "person".
+|-
+| hh_person_id
+| See object "person".
+|-
+| hh_salutation_override
+| See object "person".
+|-
+| hh_name_override
+| See object "person".
+|-
+| birthday
+| See object "person".
+|-
+| deceased
+| See object "person".
+|-
+| telephone
+| See object "person".
+|-
+| mobile
+| See object "person".
+|-
+| url
+| See object "person".
+|-
+| email
+| See object "person".
+|-
+| image
+| See object "person".
+|-
+| custom1
+| See object "person".
+|-
+| custom2
+| See object "person".
+|-
+| custom3
+| See object "person".
+|-
+| custom4
+| See object "person".
+|-
+| custom5
+| See object "person".
+|}
