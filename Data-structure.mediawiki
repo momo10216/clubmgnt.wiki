@@ -255,7 +255,7 @@ Container of all board datas including most fields of the related person object.
 | Membership type. Customizable see preferences.
 |-
 | sortorder
-|  
+| Integer number used for special sorting.
 |-
 | begin
 | Begin date of this membership.
