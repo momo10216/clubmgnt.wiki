@@ -152,9 +152,9 @@ Container of all membership datas including most fields of the related person ob
 |-
 | modifieddate
 | Modify date/time
-|- style="font-style: italic;"
-| salutation
-| See object "person".
+|-
+| bgcolor="#dddddd"| salutation
+| bgcolor="#dddddd"| See object "person".
 |-
 | name
 | See object "person".
