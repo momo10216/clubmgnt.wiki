@@ -1,6 +1,3 @@
 Welcome to the Wiki of Joomla-Component ClubManagement
 
-
- * Administration Manual
- * Features
- * FAQ
+See pages for more informations.
