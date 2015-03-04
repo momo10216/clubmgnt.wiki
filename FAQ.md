@@ -1,0 +1,2 @@
+Q: I get following error "JFolder::files: Path is not a folder:"
+A: Check out the configuration (Common / Image directory). Create the folder if not exists or remove the directory in the settings to disable pictures.
