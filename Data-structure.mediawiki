@@ -118,7 +118,8 @@ custom2 	See object "person".
 custom3 	See object "person".
 custom4 	See object "person".
 custom5 	See object "person".
-Board
+
+== Board ==
 
 Container of all board datas including most fields of the related person object.
 List of fields Column 	Description
