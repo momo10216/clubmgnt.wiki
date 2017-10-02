@@ -1,5 +1,5 @@
 Q: I get following error "JFolder::files: Path is not a folder:" <br />
 A: Check out the configuration (Common / Image directory). Create the folder if not exists or remove the directory in the settings to disable pictures.
 
-Q: What is the format of import for persons / menberships / boardjobs?
+Q: What is the format of import for persons / menberships / boardjobs?<br />
 A: Input some sample data and do an export. Same format is needed for input.
